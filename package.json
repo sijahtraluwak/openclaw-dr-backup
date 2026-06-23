@@ -1,0 +1,22 @@
+{
+  "name": "agent-router",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tool-registry-subpage.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.79.0",
+    "@google-cloud/vision": "^5.3.7",
+    "@notionhq/client": "^5.17.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "googleapis": "^171.4.0",
+    "js-yaml": "^4.1.1",
+    "openai": "^6.37.0"
+  }
+}
